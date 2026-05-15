@@ -8,7 +8,7 @@ export default defineConfig({
     proxy: {
       '/api': {
         // target: 'http://localhost:5001',
-        target:'http://16.171.35.250:5001/',
+        target:'http://13.51.72.88:5001/',
         changeOrigin: true
       }
     }

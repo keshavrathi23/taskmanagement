@@ -3,7 +3,7 @@ import axios from 'axios';
 import TaskForm from '../components/TaskForm';
 import TaskList from '../components/TaskList';
 
-const API_URL = 'http://16.171.35.250:5001/api/tasks';
+const API_URL = 'http://13.51.72.88:5001/api/tasks';
 // const API_URL = 'http://localhost:5001/api/tasks';
 
 function TasksPage() {
